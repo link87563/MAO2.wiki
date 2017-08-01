@@ -13,3 +13,5 @@ https://dotblogs.com.tw/wasichris/archive/2014/11/22/147392.aspx
 
 
 http://exile1030-blog.logdown.com/posts/110352-aspnet-mvc-mvcsitemapprovider-dynamicnodeprovider-problem
+
+https://social.msdn.microsoft.com/Forums/zh-TW/da8393aa-e434-4401-aa4a-ebb2a95a5d79/node?forum=236
